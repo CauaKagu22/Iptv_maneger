@@ -1,0 +1,5 @@
+{
+  "name": "IPTV M3U8 Manager",
+  "description": "An application to create, manage, and export IPTV M3U8 playlists. Users can add, edit, and delete channels with details like name, URL, logo, and group, then download the final .m3u8 file.",
+  "requestFramePermissions": []
+}
